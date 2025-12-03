@@ -1,0 +1,2 @@
+- [x] Update API URL in lib/views/pages/course_page.dart to https://www.boredapi.com/api/activity
+- [x] Update Activity class in lib/data/classes/activity_class.dart to match API response: remove availability, duration, kidFriendly; change accessibility to double; adjust fromJson
